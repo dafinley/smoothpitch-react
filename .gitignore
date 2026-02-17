@@ -19,6 +19,8 @@
 
 # production
 /build
+/data/projects/*.json
+!/data/projects/.gitkeep
 
 # misc
 .DS_Store
